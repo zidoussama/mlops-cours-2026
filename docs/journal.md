@@ -42,3 +42,10 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Fait :** dépendances synchronisées avec `uv sync --locked`. Le run MLflow `hello-mlops` et son artefact `hello.txt` sont accessibles. Le fichier de test DVC est lisible dans SeaweedFS.
 - **Appris :** les port-forwards doivent cibler le bon service Kubernetes. Relancer `make pf` au début de la séance.
 - **Prochaine étape :** versionner les données du projet et configurer le remote DVC du Lab 1.
+
+## S2 — 2026-12-01 — Lab 1 : versionnement
+
+- **Pilote :** @zidoussama.
+- **Fait :** pipeline DVC synchronisé avec SeaweedFS, 22 essais MLflow et trois versions dans le registre. Le modèle du pipeline (`@champion`) atteint un ROC AUC de 0.8094 et un coût métier de 108.
+- **Appris :** le modèle naïf reste sous le seuil de promotion. Feast retrouve les 20 mêmes features en lecture hors ligne et en ligne.
+- **Prochaine étape :** orchestrer le pipeline de scoring dans le Lab 2.
