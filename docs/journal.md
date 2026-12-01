@@ -35,3 +35,10 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Prochaine étape :**
 
 -->
+
+## S1 — 2026-12-01 — Lab 0 : setup
+
+- **Pilote :** @zidoussama.
+- **Fait :** dépendances synchronisées avec `uv sync --locked`. Le run MLflow `hello-mlops` et son artefact `hello.txt` sont accessibles. Le fichier de test DVC est lisible dans SeaweedFS.
+- **Appris :** les port-forwards doivent cibler le bon service Kubernetes. Relancer `make pf` au début de la séance.
+- **Prochaine étape :** versionner les données du projet et configurer le remote DVC du Lab 1.
